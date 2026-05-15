@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Times New Roman;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background:#f2f2f2;
+    margin:0;
+    padding:20px;
+    justify-content:center;
+    align-items:center;
+}
+.container{
+    width: 50%;
+    margin:auto;
+}
+#formpage{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:2px solid #ccc;
+    cursor:pointer;
+    font-size:20px;
+}
+textarea{
+    height:100px;
+    resize:none;
+}
+button{
+    width:100%;
+    padding:20px;
+    border-bottom: none;
+    font-size:25px;
+    border-radius:5px;
+    font-family:Times New Roman;
+    border-style:rounded;
+    cursor:pointer;
+    background:black;
+    color:white;
+}
+.resume{
+    background:white;
+    padding:40px;
+    width:800px;
+    height:700px;
+    margin:auto;
+    box-shadow:0px 0px 10px gray;
+}
+.resume h1{
+    font-size:40px;
+    margin-bottom:5px;
+}
+.resume h2{
+    background:#ebebeb;
+    padding:10px;
+    font-size:25px;
+    text-align:center;
+}
+.resume p{
+    line-height:2.0;
+    font-size:20px;
+    text-align:left;
+}
+#resumePage{
+    align-items:center;
+    width:1000px;
+    height:1000px;
+    margin:auto;
+}
+#rskills{
+    padding-left:20px;
+    text-align:left;
+    margin-top:10px;
+}
+#rskills li{
+    margin-bottom:8px;
+    font-size:20px;
+}
